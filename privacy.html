@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · Dark Studio</title>
+  <link rel="icon" href="assets/app-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="wrap top">
+    <a class="brand" href="./"><img src="assets/app-icon.svg" alt="">Dark Studio</a>
+    <nav>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </header>
+
+  <main class="wrap doc">
+    <h1>Privacy Policy</h1>
+    <p class="date">Effective December 3, 2026</p>
+
+    <p>Dark Studio is a desktop app for Windows that helps make and publish videos for the YouTube channel
+      Luxyz Noctis. It is used only by the channel's owner, on his own computer. This page explains which
+      data the app uses, where it is kept and how to remove it.</p>
+
+    <h2>YouTube API Services</h2>
+    <p>Dark Studio uses YouTube API Services. By using the app you agree to the
+      <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.
+      Google's handling of data is described in the
+      <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+    <h2>Data the app accesses</h2>
+    <p>When the owner signs in with Google, the app asks for these permissions:</p>
+    <ul>
+      <li><code>youtube.readonly</code>: the channel's name, its own videos and their titles, to match
+        them with the videos made in the app.</li>
+      <li><code>yt-analytics.readonly</code>: views, watch time, audience retention, subscribers and
+        similar numbers for the channel's own videos.</li>
+      <li><code>yt-analytics-monetary.readonly</code>: estimated revenue, only after the channel is monetized.</li>
+      <li><code>youtube.upload</code> (only if upload is turned on): to upload a finished video, its
+        title, description, tags, thumbnail and captions to the owner's channel, as private or scheduled.</li>
+    </ul>
+    <p>The app also reads public YouTube data (public videos, channels and their view counts) with a
+      YouTube Data API key, to research topics.</p>
+
+    <h2>How the data is used</h2>
+    <ul>
+      <li>To show the channel's statistics inside the app and compare videos.</li>
+      <li>To give the owner advice on what to improve in the next video. For this, a summary of the
+        statistics (numbers and video titles, never sign-in data) is sent to the owner's own Claude
+        account (Anthropic), which writes the advice.</li>
+      <li>To upload the owner's videos to his channel when he asks the app to.</li>
+    </ul>
+    <p>The data is not sold, not used for ads, not shared with anyone else and not used for any
+      purpose other than the ones above.</p>
+
+    <h2>Where the data is stored</h2>
+    <p>Everything stays on the owner's computer. Statistics are saved in a local database file.
+      The Google sign-in token is saved in Windows Credential Manager. Dark Studio has no server and
+      does not send data to its developer. Data from YouTube is refreshed when the owner opens the
+      statistics and old copies are replaced; stored statistics are deleted within 30 days if the
+      access is removed.</p>
+
+    <h2>Cookies</h2>
+    <p>The app does not use cookies or tracking. This website uses no cookies or analytics either.</p>
+
+    <h2>Removing access and data</h2>
+    <ul>
+      <li>Remove the app's access to your Google account at any time at
+        <a href="https://security.google.com/settings/security/permissions">Google security settings</a>.</li>
+      <li>Inside the app, the "Sign out" button (Sair) in Settings deletes the saved sign-in token.</li>
+      <li>To delete all stored data, delete the app's data folder, or write to the e-mail below and it
+        will be deleted within 7 days.</li>
+    </ul>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version is published on this page with a new date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="mailto:luxyznoctis@gmail.com">luxyznoctis@gmail.com</a></p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Dark Studio · Luxyz Noctis</span>
+      <a href="mailto:luxyznoctis@gmail.com">luxyznoctis@gmail.com</a>
+    </div>
+  </footer>
+</body>
+</html>

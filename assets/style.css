@@ -1,0 +1,94 @@
+@font-face {
+  font-family: "Bricolage";
+  src: url("bricolage-grotesque-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Figtree";
+  src: url("figtree-latin-wght-normal.woff2") format("woff2");
+  font-weight: 300 900;
+  font-display: swap;
+}
+
+:root {
+  --night: #09070f;
+  --panel: #151022;
+  --line: rgba(190, 160, 255, 0.14);
+  --violet: #a855f7;
+  --moon: #e9b8ff;
+  --ink: #efeaf9;
+  --dim: #a59cc0;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--night); }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  font: 400 17px/1.65 "Figtree", "Segoe UI", system-ui, sans-serif;
+  background:
+    radial-gradient(900px 520px at 85% -10%, rgba(168, 85, 247, 0.22), transparent 70%),
+    var(--night);
+}
+
+a { color: var(--moon); text-underline-offset: 3px; }
+a:hover { color: #fff; }
+a:focus-visible { outline: 2px solid var(--violet); outline-offset: 3px; border-radius: 4px; }
+
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px 0;
+}
+.brand { display: flex; align-items: center; gap: 12px; color: var(--ink); text-decoration: none; font: 700 19px "Bricolage", system-ui, sans-serif; }
+.brand img { width: 36px; height: 36px; border-radius: 10px; }
+.top nav { display: flex; gap: 22px; font-size: 15px; }
+.top nav a { color: var(--dim); text-decoration: none; }
+.top nav a:hover, .top nav a[aria-current] { color: var(--ink); }
+
+/* Home */
+.hero { padding: 72px 0 56px; }
+.hero h1 {
+  margin: 0;
+  font: 800 clamp(52px, 11vw, 96px)/0.95 "Bricolage", system-ui, sans-serif;
+  letter-spacing: -0.035em;
+  background: linear-gradient(180deg, #fff 30%, var(--moon));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.hero p { max-width: 34em; margin: 26px 0 0; font-size: 20px; color: var(--dim); }
+
+.flow { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.flow li { display: grid; grid-template-columns: 140px 1fr; gap: 20px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+.flow b { font: 650 18px "Bricolage", system-ui, sans-serif; }
+.flow span { color: var(--dim); }
+
+.note { margin: 48px 0 0; padding: 22px 24px; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); color: var(--dim); }
+.note strong { color: var(--ink); }
+
+/* Policy pages */
+.doc { padding: 40px 0 24px; }
+.doc h1 { margin: 0; font: 800 clamp(38px, 7vw, 56px)/1.05 "Bricolage", system-ui, sans-serif; letter-spacing: -0.025em; }
+.doc .date { margin: 12px 0 36px; color: var(--dim); }
+.doc h2 { margin: 44px 0 10px; font: 700 23px/1.25 "Bricolage", system-ui, sans-serif; }
+.doc p, .doc li { color: #d9d2ea; }
+.doc ul { padding-left: 22px; }
+.doc li { margin: 6px 0; }
+.doc code { font-size: 15px; color: var(--moon); }
+
+footer { margin-top: 72px; padding: 28px 0 48px; border-top: 1px solid var(--line); color: var(--dim); font-size: 15px; }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+
+@media (max-width: 560px) {
+  .top { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .flow li { grid-template-columns: 1fr; gap: 4px; }
+}
